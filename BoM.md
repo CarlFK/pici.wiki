@@ -7,11 +7,11 @@
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
 
-m2.5 stand off - 10mm (or taller)  [[https://smile.amazon.com/HanTof-Raspberry-Installation-Standoff-Accessories/dp/B07KM5B3PT]]
-
-12 Pins Connector Flat Ribbon Cable (pack of 5) [[https://smile.amazon.com/gp/product/B07FKPXML5]] $9
+m2.5 stand offs - 5x 10mm (or taller)  [[https://smile.amazon.com/HanTof-Raspberry-Installation-Standoff-Accessories/dp/B07KM5B3PT]]  (4x for pi/hat, 1x for camera mount wire)
 
 2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.  like this, only 2 rows: [[https://smile.amazon.com/Generic-Breakaway-Headers-Length-Centered/dp/B015KA0RRU]]
+
+2x6 Pins Ribbon Cable (pack of 5) [[https://smile.amazon.com/gp/product/B07FKPXML5]] $9
 
 Paperclip for ribbon cable management [[https://www.decisionproblem.com/paperclips]]
 
