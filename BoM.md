@@ -6,3 +6,7 @@ Arty FPGA board (or whatever FPGA board you want to CI)
 [[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
+
+12 Pins Connector Flat Ribbon Cable (pack of 5) [[https://smile.amazon.com/gp/product/B07FKPXML5]] $9
+
+2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.
