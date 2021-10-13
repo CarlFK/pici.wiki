@@ -7,11 +7,17 @@
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
 
+m2.5 stand off - 10mm (or taller)  [[https://smile.amazon.com/HanTof-Raspberry-Installation-Standoff-Accessories/dp/B07KM5B3PT]]
+
 12 Pins Connector Flat Ribbon Cable (pack of 5) [[https://smile.amazon.com/gp/product/B07FKPXML5]] $9
 
 2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.  like this, only 2 rows: [[https://smile.amazon.com/Generic-Breakaway-Headers-Length-Centered/dp/B015KA0RRU]]
+
+Paperclip for ribbon cable management [[https://www.decisionproblem.com/paperclips]]
 
 USB A to micro 12" 
 [[https://smile.amazon.com/OKRAY-Durable-Braided-Charging-Compatible/dp/B019BZLXWS]] 
 
 6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
+
+USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
