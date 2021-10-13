@@ -1,9 +1,7 @@
+
 [Raspberry Pi 3B](https://smile.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01N13X8V1) $70
 
 [Pmod HAT Adapter: Pmod Expansion for Raspberry Pi](https://digilent.com/shop/pmod-hat-adapter-pmod-expansion-for-raspberry-pi/)    [[https://smile.amazon.com/Digilent-Pmod-HAT-Adapter-Expansion/dp/B079MHQGDJ]]  $15
-
-[Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
-[[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
 
@@ -25,3 +23,6 @@ USB A to micro 12"
 6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
 
 USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
+
+[Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
+[[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
