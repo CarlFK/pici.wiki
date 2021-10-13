@@ -7,7 +7,11 @@
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
 
+M3.5 Ring Terminal and 14 gauge copper wire to attach pi to camera [[https://smile.amazon.com/gp/product/B083J11C6S]] $6 for 100.  (maybe figure this out yourself)
+
 m2.5 stand offs - 5x 10mm (or taller)  [[https://smile.amazon.com/HanTof-Raspberry-Installation-Standoff-Accessories/dp/B07KM5B3PT]]  (4x for pi/hat, 1x for camera mount wire)
+
+Washers (for mounting on rack shelf with large holes, and for camera mount wire) [[https://smile.amazon.com/M2-5-Stainless-Washers-Metric-MonsterBolts/dp/B0844KGYT8/]]  $5
 
 2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.  like this, only 2 rows: [[https://smile.amazon.com/Generic-Breakaway-Headers-Length-Centered/dp/B015KA0RRU]]
 
