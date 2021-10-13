@@ -2,11 +2,16 @@
 
 [Pmod HAT Adapter: Pmod Expansion for Raspberry Pi](https://digilent.com/shop/pmod-hat-adapter-pmod-expansion-for-raspberry-pi/)    [[https://smile.amazon.com/Digilent-Pmod-HAT-Adapter-Expansion/dp/B079MHQGDJ]]  $15
 
-Arty FPGA board (or whatever FPGA board you want to CI)
+[Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
 [[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
 
 12 Pins Connector Flat Ribbon Cable (pack of 5) [[https://smile.amazon.com/gp/product/B07FKPXML5]] $9
 
-2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.
+2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.  like this, only 2 rows: [[https://smile.amazon.com/Generic-Breakaway-Headers-Length-Centered/dp/B015KA0RRU]]
+
+USB A to micro 12" 
+[[https://smile.amazon.com/OKRAY-Durable-Braided-Charging-Compatible/dp/B019BZLXWS]] 
+
+6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
