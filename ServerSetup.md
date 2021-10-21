@@ -5,4 +5,8 @@ The server hosts all the files.  Nothing lives on a Pi.
 ## Requirements 
  - 2 network ports
  - Debian 
- - run fpga tools?  (
+ - It does not run fpga tools, so no cpu or arch requirements.
+
+
+## Switch
+ - https://www.netgear.com/business/wired/switches/smart/s3300-28x/
