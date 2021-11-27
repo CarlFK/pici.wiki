@@ -1,4 +1,5 @@
-https://www.raspberrypi.com/documentation/computers/remote-access.html 
+
+https://www.raspberrypi.com/documentation/computers/remote-access.html#network-boot-your-raspberry-pi
 
 ![aspi-config-6](https://github.com/CarlFK/pici/blob/main/doc/img/raspi-config-6.png)
 
