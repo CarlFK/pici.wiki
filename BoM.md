@@ -1,3 +1,5 @@
+Hardboard Tempered Panel (aka Masonite) (Common: 1/8 in. 4 ft. x 8 ft.; Actual: 0.115 in. x 47.7 in. x 95.7 in.) https://www.homedepot.com/p/Hardboard-Tempered-Panel-Common-1-8-in-4-ft-x-8-ft-Actual-0-115-in-x-47-7-in-x-95-7-in-832777/202189720 $15
+
 
 [Raspberry Pi 3B](https://smile.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01N13X8V1) $70
 
@@ -9,8 +11,25 @@ https://smile.amazon.com/gp/product/B094RGMBS9 whiteeeen 10pcs 10Pin IDC Connect
 
 2x40 Long Pins Break-away Male Headers 0.1" 2.54mm Equal Length Long Centered Double Sided 17mm(pack of 5) [[https://smile.amazon.com/gp/product/B07842GC5F]] $8  (17mm is too long.  15mm (6mm pins) would be better.  like this, only 2 rows: [[https://smile.amazon.com/Generic-Breakaway-Headers-Length-Centered/dp/B015KA0RRU]]
 
+Screws to attach pi to board holder: 
+M2.5 x 0.45 mm Thread, 10 mm Long Steel Phillips Flat Head Screws
+https://www.mcmaster.com/91420A020/
+
+
+USB A to micro 12" 
+[[https://smile.amazon.com/OKRAY-Durable-Braided-Charging-Compatible/dp/B019BZLXWS]] 
+
+6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
+
+USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
+
+[Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
+[[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
 
 Pi Camera and mount [[https://smile.amazon.com/Raspberry-Camera-Module-OV5647-Compatible/dp/B09CL2L5DW]] $7
+
+
+Legacy flat plan:
 
 M3.5 Ring Terminal and 14 gauge copper wire to attach pi to camera [[https://smile.amazon.com/gp/product/B083J11C6S]] $6 for 100.  (maybe figure this out yourself)
 
@@ -22,12 +41,3 @@ Washers (for mounting on rack shelf with large holes, and for camera mount wire)
 
 Paperclip for ribbon cable management [[https://www.decisionproblem.com/paperclips]]
 
-USB A to micro 12" 
-[[https://smile.amazon.com/OKRAY-Durable-Braided-Charging-Compatible/dp/B019BZLXWS]] 
-
-6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
-
-USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
-
-[Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
-[[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
