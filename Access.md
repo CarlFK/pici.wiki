@@ -1,4 +1,5 @@
-Things are still being built, this page will someday be replaced with a nice UI to manage all this. 
+Things are still being built, very much Work in Progress right now. The machines may not be on/up/etc.
+This page will someday be replaced with a nice UI to manage all this. 
 Until then:
 ```
 There are 2 locations. 
