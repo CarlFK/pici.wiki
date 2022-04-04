@@ -16,5 +16,7 @@ fpga-gw.mithis.com - location 1
 22622 22644
 
 fpga-gw-ps1.mithis.com location 2
+
 24722 24744
 ```
+`ssh pi@fpga-gw-ps1.mithis.com -p 24722`
