@@ -20,8 +20,9 @@ https://www.mcmaster.com/91420A020/
 * USB A to micro 12" [[https://smile.amazon.com/OKRAY-Durable-Braided-Charging-Compatible/dp/B019BZLXWS]] 
 
 * 6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
-* [[https://smile.amazon.com/Monoprice-Cat6-Ethernet-Patch-Cable/dp/B07JMLLDLG/]]  
-* [[https://smile.amazon.com/Monoprice-ZerobootCat6-Ethernet-Patch-Cable/dp/B00Y42DCO6/]] (out of stock!)
+ [[https://smile.amazon.com/Monoprice-Cat6-Ethernet-Patch-Cable/dp/B07JMLLDLG/]]  
+ [[https://smile.amazon.com/Monoprice-ZerobootCat6-Ethernet-Patch-Cable/dp/B00Y42DCO6/]] (out of stock!)
+[[https://smile.amazon.com/Monoprice-ZerobootCat5e-Ethernet-Patch-Cable/dp/B00Y42IHXM]]  
 
 * USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
 [[https://smile.amazon.com/dp/B09PDHHKSP]] faster delivery 
