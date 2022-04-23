@@ -17,18 +17,25 @@ M2.5 x 0.45 mm Thread, 10 mm Long Steel Phillips Flat Head Screws
 https://www.mcmaster.com/91420A020/
 
 
-* USB A to micro 12" [[https://smile.amazon.com/OKRAY-Durable-Braided-Charging-Compatible/dp/B019BZLXWS]] 
+* USB A to micro 12" - Pi to Arty
+[[https://smile.amazon.com/gp/product/B011KMSNXM/]]  6-pack
 
-* 6" Ethernet [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
- [[https://smile.amazon.com/Monoprice-Cat6-Ethernet-Patch-Cable/dp/B07JMLLDLG/]]  
- [[https://smile.amazon.com/Monoprice-ZerobootCat6-Ethernet-Patch-Cable/dp/B00Y42DCO6/]] (out of stock!)
-[[https://smile.amazon.com/Monoprice-ZerobootCat5e-Ethernet-Patch-Cable/dp/B00Y42IHXM]]  
+
+* 6" Ethernet 
+>  [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  
+>  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
+>  [[https://smile.amazon.com/Monoprice-Cat6-Ethernet-Patch-Cable/dp/B07JMLLDLG/]]  
+>  [[https://smile.amazon.com/Monoprice-ZerobootCat6-Ethernet-Patch-Cable/dp/B00Y42DCO6/]] (out of stock!)
+>  [[https://smile.amazon.com/Monoprice-ZerobootCat5e-Ethernet-Patch-Cable/dp/B00Y42IHXM]]  
+>  [[https://smile.amazon.com/Buhbo-6-inch-Ethernet-Network-10-Pack/dp/B01I5PXUTY]] 10 pack
 
 * USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
 [[https://smile.amazon.com/dp/B09PDHHKSP]] faster delivery 
 
 * Pi Camera (4 pack) [[https://smile.amazon.com/gp/product/B08M9RY3DQ]]  $16 ($4 each)
 
+
+***
 
 Legacy flat plan:
 
