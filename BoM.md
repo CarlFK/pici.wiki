@@ -39,6 +39,20 @@ https://www.mcmaster.com/91420A020/
 
 * Pi Camera (4 pack) [[https://smile.amazon.com/gp/product/B08M9RY3DQ]]  $16 ($4 each)
 
+* Camera mounting hardware:
+[[https://smile.amazon.com/XunLiu-Phillips-Metric-Plastic-Machine/dp/B07LDGPTN7/]]
+size: M2X6 (top middle)
+1x Pack of 100
+XunLiu M2 6MM Nylon Phillips Screw Metric Plastic Machine Pan Round Head Screw Pack of 100 (M2X6)
+
+[[https://smile.amazon.com/Quickun-Plastic-Finished-Fastener-Quantity/dp/B091C31ZF8]]
+Size: M2-0.4 (top left)
+2x (pack of 50)
+Quickun Plastic M2-0.4 Threads Nylon Finished Hex Nut Female Thread Hex Screw Nut Fastener Tool, Quantity 50
+
+bracket mounting: 3M x 12 is fine:
+* [[https://smile.amazon.com/uxcell-Stainless-Socket-Combine-Washers/dp/B07NZLH6FL]]
+* [[https://smile.amazon.com/Prime-Line-9087777-Finished-M3-0-50-25-Pack/dp/B07DS6113V/]]
 
 ***
 
