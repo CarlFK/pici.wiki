@@ -1,6 +1,5 @@
-* camera ribbon cable - attach to pi
-* hat on pi
-* 4 screws into board, secure with 4 donuts
+* camera ribbon cable through hat, cable to pi, hat on pi
+* 4 screws into card, secure with 4 donuts
 * pi on screws, screw into hat standoffs
 
 * velcro straps into slots 
