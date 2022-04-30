@@ -1,3 +1,6 @@
+v4 netboot is enabled out of the box.
+
+https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-4-bootloader-configuration
 
 https://www.raspberrypi.com/documentation/computers/remote-access.html#network-boot-your-raspberry-pi
 
