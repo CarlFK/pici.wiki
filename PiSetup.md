@@ -6,10 +6,11 @@ https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#BOOT_ORDER
 the BOOT_ORDER field tells it what things it can boot from, and in what order to check them
 youll need a 2 in there for it to netboot
 it is possible to create an SD card from an x86 system, that will re-flash the pi4 with your desired config
+
 https://gist.github.com/cleverca22/b50adb85384f94979f15b6572ad20d64
 rpi4 self reflashing 
+
 https://github.com/raspberrypi/rpi-eeprom
-Installation scripts and binaries for the closed sourced Raspberry Pi 4 EEPROMs - GitHub - 
 raspberrypi/rpi-eeprom: Installation scripts and binaries for the closed sourced Raspberry Pi 4 EEPROMs
 
 you use the rpi-eeprom-config (python script) from here to embed a bootconf.txt into a firmware version of your choice, 
