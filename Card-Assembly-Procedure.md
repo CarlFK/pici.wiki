@@ -4,8 +4,9 @@
 
 * velcro straps into slots 
 * Arty LRF into holes, hot glue from behind
-* Light pipes into slot, hot glue from top
 
 * ribbon cables 1 and 2 plug and route
-* ethernet dongles
-* usb
+* ethernet dongles - PoE on top (so you can disconnect from the switch)
+* usb 
+
+* Light pipes into slot, hot glue from top
