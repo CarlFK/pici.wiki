@@ -11,3 +11,5 @@ A Pi manages an FPGA board: load bitstream, check pmod and serial port, view the
 [[PiSetup]] - enable netboot, pmod hat, mount the camera and all the wires
 
 [[Access]] - to instances  
+
+[[TODO]] - Things to do.    
