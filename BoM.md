@@ -22,6 +22,7 @@ https://www.mcmaster.com/91420A020/
 
 
 * 6" Ethernet 
+>  [[https://www.monoprice.com/product?p_id=13098]] Monoprice ZEROboot Cat5e 0.5ft
 >  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
 >  [[https://smile.amazon.com/Monoprice-Cat6-Ethernet-Patch-Cable/dp/B07JMLLDLG/]]  
 >  [[https://smile.amazon.com/Monoprice-ZerobootCat6-Ethernet-Patch-Cable/dp/B00Y42DCO6/]] (out of stock!)
