@@ -22,7 +22,6 @@ https://www.mcmaster.com/91420A020/
 
 
 * 6" Ethernet 
->  [[https://smile.amazon.com/Monoprice-SlimRun-Cat6A-Ethernet-Patch/dp/B07957TB8F]]  
 >  [[https://www.monoprice.com/product?p_id=34211]]  (shorter connector housing and strain relief) 
 >  [[https://smile.amazon.com/Monoprice-Cat6-Ethernet-Patch-Cable/dp/B07JMLLDLG/]]  
 >  [[https://smile.amazon.com/Monoprice-ZerobootCat6-Ethernet-Patch-Cable/dp/B00Y42DCO6/]] (out of stock!)
