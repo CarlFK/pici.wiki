@@ -32,7 +32,7 @@ https://www.mcmaster.com/91420A020/
 
 * USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
 [[https://smile.amazon.com/dp/B09PDHHKSP]] faster delivery 
-
+[[https://smile.amazon.com/Network-1000Mbps-Gigabit-Ethernet-Adapter/dp/B07PLJPXHB/]]  Gigabit Usb 2
 
 * [[https://smile.amazon.com/gp/product/B07K79PPRG]] PoE Dongle (8 pack) Micro-USB (out of stock)
 * [[https://smile.amazon.com/dp/B079D99Y3Y]] 100mb / Micro usb, (4 pack, in stock) $29/4 = $7 each
