@@ -33,7 +33,9 @@ https://www.mcmaster.com/91420A020/
 * USB Ethernet [[https://smile.amazon.com/urjipstore-Ethernet-Adapter-Network-Windows/dp/B08L8T3QT2]] (short housing and strain relief) $3
 [[https://smile.amazon.com/dp/B09PDHHKSP]] faster delivery 
 
+
 * [[https://smile.amazon.com/gp/product/B07K79PPRG]] PoE Dongle (8 pack) Micro-USB
+* [[https://smile.amazon.com/dp/B079D99Y3Y]] (4 pack in stock) Micro-USB
 * [[https://smile.amazon.com/dp/B07PZX786Q/]] (4 pack in stock) Micro-USB
 * [[https://smile.amazon.com/dp/B08J41JNF8]] (usb-c)
 
