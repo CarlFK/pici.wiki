@@ -2,7 +2,8 @@
 
 * [Raspberry Pi 3B](https://smile.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01N13X8V1) $lots 
 
-* [Pmod HAT Adapter: Pmod Expansion for Raspberry Pi](https://digilent.com/shop/pmod-hat-adapter-pmod-expansion-for-raspberry-pi/)    [[https://smile.amazon.com/Digilent-Pmod-HAT-Adapter-Expansion/dp/B079MHQGDJ]]  $15
+* Pmod HAT Adapter: Pmod Expansion for Raspberry Pi
+[[https://digilent.com/shop/pmod-hat-adapter-pmod-expansion-for-raspberry-pi/]]  [[https://smile.amazon.com/Digilent-Pmod-HAT-Adapter-Expansion/dp/B079MHQGDJ]]  $15
 
 * [Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
 [[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
