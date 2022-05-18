@@ -8,6 +8,9 @@
 * [Arty FPGA board (or whatever FPGA board you want to CI)](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board)
 [[https://smile.amazon.com/Arty-A7-Artix-7-Development-Hobbyists/dp/B07D1DVRG6]]  $150
 
+* header hole plug (to prevent hooking 3v to 3v which might be bad)
+[[https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/499712-1/30104]]
+
 * Ribbon cable/connectors for pmod (Don't connect 3v power pins as that might be what blows out a power management chip on the pi)
 https://smile.amazon.com/gp/product/B094RGMBS9 whiteeeen 10pcs 10Pin IDC Connector Flat Ribbon Colorful Cable 2.54mm Pitch with Female to Female Sockets (20cm/7.87") 
 
