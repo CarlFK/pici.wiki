@@ -21,4 +21,7 @@ fpga-gw-ps1.mithis.com location 2
 ```
 `ssh -p 14322 p@fpga-gw.mithis.com`
 `ssh -p 23622 pi@fpga-gw-ps1.mithis.com`
-`ssh -p 24722 pi@fpga-gw-ps1.mithis.com`
+
+`ssh -p 11322 pi@fpga-gw-ps1.mithis.com`
+
+
