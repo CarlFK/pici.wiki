@@ -36,3 +36,6 @@ https://github.com/CarlFK/pici/blob/main/ansible/roles/firewall/templates/nftabl
 
 To ssh to the pi plugged into port 13 at ps1:
 `ssh -p 11322 pi@fpga-gw-ps1.mithis.com`
+
+The  fpga board currently hooked up: 
+https://digilent.com/shop/arty-a7-artix-7-fpga-development-board/
