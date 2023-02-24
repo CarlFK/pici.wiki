@@ -13,6 +13,8 @@ rpi4 self reflashing
 https://github.com/raspberrypi/rpi-eeprom
 raspberrypi/rpi-eeprom: Installation scripts and binaries for the closed sourced Raspberry Pi 4 EEPROMs
 
+rpi-eeprom-config --edit, and set BOOT_UART=1
+
 you use the rpi-eeprom-config (python script) from here to embed a bootconf.txt into a firmware version of your choice, 
 then you pop pieeprom.bin, pieeprom.sig, and recovery.bin onto an SD card, and boot it
 
