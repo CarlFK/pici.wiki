@@ -50,7 +50,9 @@ f4pga: DONE
 
 Go to https://ps1.fpgas.mithis.com
 
-Use scp to copy the file from your local box to the pi.  Find the port that is forwarded to the Pi's ssh, example: 10222
+Use scp to copy the file from your local box to the pi.  
+Find the port that is forwarded to the Pi's ssh, example: 10222
+
 `scp -P 10222  xc7/counter_test/build/arty_35/top.bit pi@ps1.fpgas.mithis.com:`
 
 ### Load the bitstream onto the Arty
