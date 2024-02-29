@@ -11,7 +11,7 @@
 1. Arty A7-35T  https://digilent.com/reference/programmable-logic/arty-a7/
 1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
 1. A camera pointed at the Arty
-1. Handy packages https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20 like openFPGALoader
+1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
 1. A web interface:  
  * live camera video feed
  * shell access to the Pi
