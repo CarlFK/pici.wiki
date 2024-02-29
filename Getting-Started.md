@@ -50,6 +50,8 @@ f4pga: DONE
 
 Go to https://ps1.fpgas.mithis.com
 
+Pick a Pi, hit its Reset button.  Watch the boot messages in the status window.  When it says "ssh" that means the ssh server is ready for connections. 
+
 Use scp to copy the file from your local box to the pi.  
 Find the port that is forwarded to the Pi's ssh, example: 10222
 
