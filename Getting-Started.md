@@ -10,16 +10,16 @@
  ### What is available
 1. Arty A7-35T  https://digilent.com/reference/programmable-logic/arty-a7/
 1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
-1. a camera 
-1. some handy packages https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20 like openFPGALoader
-1. A web interface: https://ps1.fpgas.mithis.com
- * the camera
+1. A camera pointed at the Arty
+1. Handy packages https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20 like openFPGALoader
+1. A web interface:  
+ * live camera video feed
  * shell access to the Pi
  * power cycle the Pi (which also power cycles the Arty) 
+ * pi status message window
 
 The Pi OS boots from a Read Only file server. 
-Updates are stored in the pi's ram, which means you can do anything 
-
+Updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
 
 
  ### Build a bitstream
