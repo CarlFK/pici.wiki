@@ -47,12 +47,13 @@ Target bitstream -> .../f4pga-examples/xc7/counter_test/build/arty_35/top.bit
 f4pga: DONE
 ```
 ### Put the bitstream on the pi
+
+Go to https://ps1.fpgas.mithis.com
+
 Use scp to copy the file from your local box to the pi.  Find the port that is forwarded to the Pi's ssh, example: 10222
 `scp -P 10222  xc7/counter_test/build/arty_35/top.bit pi@ps1.fpgas.mithis.com:`
 
- 1. Load the bitstream onto the Arty
-
-Go to https://ps1.fpgas.mithis.com/
+### Load the bitstream onto the Arty
 
 ssh into the pi.  Either click the ssh link in the browser to use the wssh client, or use your favorite ssh client. 
 
