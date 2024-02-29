@@ -1,11 +1,27 @@
 # How to make the lights blink
 ## Summary:
+ 1. What is available. 
  1. Build a bitstream
  1. Put the bitstream on the pi
  1. Load the bitstream onto the Arty
  1. Watch the lights blink!
 
 ## Details:
+ ### What is available
+1. Arty A7-35T  https://digilent.com/reference/programmable-logic/arty-a7/
+1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
+1. a camera 
+1. some handy packages https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20 like openFPGALoader
+1. A web interface: https://ps1.fpgas.mithis.com
+ * the camera
+ * shell access to the Pi
+ * power cycle the Pi (which also power cycles the Arty) 
+
+The Pi OS boots from a Read Only file server. 
+Updates are stored in the pi's ram, which means you can do anything 
+
+
+
  ### Build a bitstream
 Do this locally (your computer that you are likely using to read this wiki page.)  You might be able to do it all on the pi, you are welcome to try, but it's a bit lengthy and the pi probably doesn't have enough local storage. 
 
@@ -35,6 +51,8 @@ Use scp to copy the file from your local box to the pi.  Find the port that is f
 `scp -P 10222  xc7/counter_test/build/arty_35/top.bit pi@ps1.fpgas.mithis.com:`
 
  1. Load the bitstream onto the Arty
+
+Go to https://ps1.fpgas.mithis.com/
 
 ssh into the pi.  Either click the ssh link in the browser to use the wssh client, or use your favorite ssh client. 
 
