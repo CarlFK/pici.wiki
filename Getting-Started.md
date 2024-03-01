@@ -75,4 +75,10 @@ Flash SRAM: [==================================================] 100.00%
 Done
 ```
 ### Watch the lights blink:
-Click the 'play' button on the video player.  You should see the LEDs on the Arty board flashing.  The camera's field of view isn't the best, so you may only see some flicker off to the side.
+Click the 'play' button on the video player.  You should see the LEDs on the Arty board flashing.  
+
+Sadly there is a good 30 seconds of latency between the camera and the video player.
+The camera's field of view isn't the best, so you may only see some flicker off to the side.  
+
+Next, try more demos!
+It doesn't make much sense to try the ones that require touching the switches on the board.  So that leaves picosoc_demo
