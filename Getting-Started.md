@@ -81,4 +81,7 @@ Sadly there is a good 30 seconds of latency between the camera and the video pla
 The camera's field of view isn't the best, so you may only see some flicker off to the side.  
 
 Next, try more demos!
-It doesn't make much sense to try the ones that require touching the switches on the board.  So that leaves picosoc_demo, LiteX, 
+It doesn't make much sense to try the ones that require touching the switches on the board.  
+* picosoc_demo
+* LiteX
+* Linux LiteX - except it errored: https://github.com/chipsalliance/f4pga-examples/issues/381
