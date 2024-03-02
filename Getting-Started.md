@@ -7,11 +7,11 @@
  1. Watch the lights blink!
 
 ## Details:
- ### What is available
+### What is available
 1. Arty A7-35T  https://digilent.com/reference/programmable-logic/arty-a7/
 1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
-1. A camera pointed at the Arty
 1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
+1. A camera pointed at the Arty
 1. A web interface:  
  * live camera video feed
  * shell access to the Pi
@@ -19,10 +19,9 @@
  * pi status message window
 
 The Pi OS boots from a Read Only file server. 
-Updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
+File System updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
 
-
- ### Build a bitstream
+### Build a bitstream
 Do this locally (your computer that you are likely using to read this wiki page.)  You might be able to do it all on the pi, you are welcome to try, but it's a bit lengthy and the pi probably doesn't have enough local storage. 
 
    1. Install the F4PGA tools:
@@ -77,11 +76,11 @@ Done
 ### Watch the lights blink:
 Click the 'play' button on the video player.  You should see the LEDs on the Arty board flashing.  
 
-Sadly there is a good 30 seconds of latency between the camera and the video player.  When openFPGALoader is done, run the date command, look at the minutes:seconds, and wait for that time stamp in the video feed.
-The camera's field of view isn't the best, so you may only see some flicker off to the side.  
+Sadly there is a good 30 seconds of latency between the camera and the video player.  When openFPGALoader is done, look at the prompt h:min:sec , and wait for that time stamp to show up on the video feed.
+The camera's field of view isn't always the best, so you may only see some flicker off to the side.  
 
 Next, try more demos!
 It doesn't make much sense to try the ones that require touching the switches on the board.  
 * picosoc_demo
-* LiteX
-* Linux LiteX - except it errored: https://github.com/chipsalliance/f4pga-examples/issues/381
+* LiteX - `tio /dev/ttyUSB1` is a handy Terminal IO client.  ^Tq to quit. 
+* Linux LiteX - except it errors: https://github.com/chipsalliance/f4pga-examples/issues/381
