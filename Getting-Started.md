@@ -76,7 +76,8 @@ Done
 ### Watch the lights blink:
 Click the 'play' button on the video player.  You should see the LEDs on the Arty board flashing.  
 
-Sadly there is a good 30 seconds of latency between the camera and the video player.  When openFPGALoader is done, look at the prompt h:min:sec , and wait for that time stamp to show up on the video feed.
+Sadly there is a good 30-60 seconds of latency between the camera and the video player.  When openFPGALoader is done, look at the prompt h:min:sec , and wait for that time stamp to show up on the video feed. VLC is slightly better, but only by about 5 seconds, so not really.  https://github.com/CarlFK/pici/issues/15
+
 The camera's field of view isn't always the best, so you may only see some flicker off to the side.  
 
 Next, try more demos!
