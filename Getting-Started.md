@@ -13,10 +13,10 @@
 1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
 1. A camera pointed at the Arty
 1. A web interface:  
- * power cycle the Pi (which also power cycles the Arty) 
- * pi status message window
- * shell access to the Pi
- * live camera video feed
+ * Reset button to power cycle the Pi (which also power cycles the Arty) 
+ * pi status message window - power on or off, boot messages. 
+ * shell access to the Pi - Web SSH for easy one click access. (using a local ssh client is also supported)
+ * live camera video feed - So you can watch the lights blink.
 
 The Pi OS boots from a Read Only file server. 
 Pi file system updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
