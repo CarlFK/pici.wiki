@@ -2,6 +2,10 @@ PiCI - Raspberry Pi setup for FPGA CI
 
 A Pi manages an FPGA board: load bitstream, check pmod and serial port, view the board with the Pi's camera.
 
+## Using the system
+[[Getting-Started]] - less reading more doing.
+
+## Building the system
 [[RoadMap]] - the grand plan
 
 [[BoM]] - stuff to buy
