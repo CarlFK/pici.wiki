@@ -13,13 +13,13 @@
 1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
 1. A camera pointed at the Arty
 1. A web interface:  
- * live camera video feed
- * shell access to the Pi
  * power cycle the Pi (which also power cycles the Arty) 
  * pi status message window
+ * shell access to the Pi
+ * live camera video feed
 
 The Pi OS boots from a Read Only file server. 
-File System updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
+Pi file system updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
 
 ### Build a bitstream
 Do this locally (your computer that you are likely using to read this wiki page.)  You might be able to do it all on the pi, you are welcome to try, but it's a bit lengthy and the pi probably doesn't have enough local storage. 
