@@ -111,14 +111,19 @@ ssh to the pi,
 ### LiteX 
 
 Read the docs, build the bitstream, copy to pi:
+
 `scp -P 13422 build/picorv32/arty_35/gateware/arty.bit pi@fpgas.mithis.com:Uploads`
 
 ssh to the pi, use tmux (or screen, or many ssh connections) to have 2 shells to run these two commands:
+
 `tio /dev/ttyUSB1' 
+
 tio is a handy Terminal IO client.  like it tells you: ^Tq to quit. (don't quit just yet.)
 
 On a freshly rebooted system (pi/arty) you will see the default Arty menu (the BTNs are the buttons on the board, not the keys on your keyboard, so don't try typing BTN.) or a spew of I'm not sure what the previous demo was doing to the serial port.  You should see the Litex boot messages once you load it in the 2nd shell:
+
 `openFPGALoader -b arty Uploads/arty.bit`
+
 Change to the serial terminal shell, see the LitexX ascii art *Build your hardware, easily!* lots of specs ending with *No boot medium found* (expected.)
 
 Type `help` and see lots of things.  Two that are interesting: 
@@ -135,11 +140,12 @@ Settings Leds to 0x101010
 
 ### Linux LiteX 
 
-The F4PGA docs ... I logged https://github.com/chipsalliance/f4pga-examples/issues/381 and a patch.  Until that issue gets resolved and I remove this, you will need to 
+The F4PGA docs get are a bit wonky (I think?) so I logged https://github.com/chipsalliance/f4pga-examples/issues/381 and a patch.  Until that issue gets resolved and I remove this, you will need to:
 
 `git submodule update --init --recursive`
 
-Then build for Arty35, which builds both the bitstream and some files that will be loaded via a tftp client running on the Arty fetching from the pi's tftp server.  So, upload:
+Then build for Arty35, which builds both the bitstream and some files that will be loaded via a tftp client running on the Arty fetching from the pi's tftp server.  
+upload:
 ```
 scp -r -P 10522 \
     buildroot emulator build/arty_35/top.bit \
@@ -162,7 +168,9 @@ renamed 'Uploads/emulator/emulator.bin' -> '/srv/tftp/emulator.bin'
 ```
 
 Load the bitstream:
+
 `openFPGALoader -b arty Uploads/top.bit`
+
 switch to the serial terminal, and you should see 
 Litex banner, ram tests, etc.
 ```
@@ -227,10 +235,4 @@ PING 192.168.100.100 (192.168.100.100): 56 data bytes
 64 bytes from 192.168.100.100: seq=0 ttl=64 time=18.144 ms
 64 bytes from 192.168.100.100: seq=1 ttl=64 time=4.538 ms
 ```
-
-
-
-
-
-
 
