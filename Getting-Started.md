@@ -16,8 +16,7 @@ The rest of this pages guides you though a few examples.
 You will use your local machine for most of the work, then move the needed files to the pi/arty to see what happens.  
 
 ### What is available
-1. FPGA board Arty A7-35T which has a Xilinx Artix-7  <https://www.mouser.com/new/xilinx/xilinx-artix-7-fpgas>
- https://digilent.com/reference/programmable-logic/arty-a7/
+1. FPGA board Arty A7-35T which has a Xilinx Artix-7  https://www.mouser.com/new/xilinx/xilinx-artix-7-fpgas
 1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
 1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
 1. A camera pointed at the Arty's LEDs
