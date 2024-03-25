@@ -32,7 +32,7 @@ Pi file system updates are stored in the pi's ram, which means whatever you do, 
 ### Build a bitstream
 Do this locally (your computer that you are likely using to read this wiki page.)  You might be able to do it all on the pi, you are welcome to try, but it's a bit lengthy and the pi probably doesn't have enough local storage. 
 
-   1. To install the F4PGA tools, follow these instructions:  
+   1. Follow these instructions to install the F4PGA tools and build the first example:
 
 https://f4pga-examples.readthedocs.io/en/latest/getting.html
 
