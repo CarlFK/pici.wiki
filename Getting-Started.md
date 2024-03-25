@@ -1,5 +1,6 @@
 # How to make the lights blink
 ## Summary:
+ 1. What it is. 
  1. What is available. 
  1. Build a bitstream
  1. Put the bitstream on the pi
@@ -8,16 +9,23 @@
  1. More examples, boot Linux!
 
 ## Details:
+
+### What it is
+Access to a real FPGA for you to experiment with.  
+The rest of this pages guides you though a few examples.
+You will use your local machine for most of the work, then move the needed files to the pi/arty to see what happens.  
+
 ### What is available
-1. Arty A7-35T  https://digilent.com/reference/programmable-logic/arty-a7/
+1. FPGA board Arty A7-35T which has a Xilinx Artix-7  <https://www.mouser.com/new/xilinx/xilinx-artix-7-fpgas>
+ https://digilent.com/reference/programmable-logic/arty-a7/
 1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
 1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
-1. A camera pointed at the Arty
-1. A web interface:  
+1. A camera pointed at the Arty's LEDs
+1. Web interface:  
  * Reset button to power cycle the Pi (which also power cycles the Arty) 
  * pi status message window - power on or off, boot messages. 
- * shell access to the Pi - Web SSH for easy one click access. (using a local ssh client is also supported)
- * live camera video feed - So you can watch the lights blink.
+ * Shell access to the Pi - Web SSH for easy one click access. (using a local ssh client is also supported)
+ * Live camera video feed - So you can watch the lights blink.
 
 The Pi OS boots from a Read Only file server. 
 Pi file system updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
@@ -31,7 +39,8 @@ https://f4pga-examples.readthedocs.io/en/latest/getting.html
 
  When you get to this step:
 
-`Select your target FPGA family: Artix-7`
+`Select your target FPGA family:`
+select `Artix-7`
 
    2. Build the counter test:
       https://f4pga-examples.readthedocs.io/en/latest/xc7/counter_test.html
@@ -46,6 +55,8 @@ Module `bitstream-generic` has finished its work!
 Target bitstream -> .../f4pga-examples/xc7/counter_test/build/arty_35/top.bit
 f4pga: DONE
 ```
+Then stop following the F4PGA tutorial and continue with the next step here:
+
 ### Put the bitstream on the pi
 
 Go to https://ps1.fpgas.mithis.com
@@ -101,7 +112,7 @@ After this step:
 > At completion, the bitstreams are located in the build directory:
 > cd picosoc_demo/build/<board>
 
-copy the files to the pi:
+copy the file to the pi:
 `scp -P 13422 picosoc_demo/build/arty_35/top.bit pi@fpgas.mithis.com:Uploads`
 
 ssh to the pi, 
