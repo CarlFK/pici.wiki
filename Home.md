@@ -5,6 +5,8 @@ A Pi manages an FPGA board: load bitstream, check pmod and serial port, view the
 ## Using the system
 [[Getting-Started]] - less reading more doing.
 
+[[Wiring-Diagram]] - What wires go where.
+
 ## Building the system
 [[RoadMap]] - the grand plan
 
