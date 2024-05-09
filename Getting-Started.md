@@ -14,8 +14,10 @@
 Access to a real FPGA for you to experiment with.  
 The rest of this pages guides you though a few examples.
 You will use your local machine for most of the work, then move the needed files to the pi/arty to see what happens.  
-
 ### What is available
+<details>
+<summary>(You can skip this, but everyone wants to know what is "in the box")</summary>
+
 1. FPGA board Arty A7-35T which has a Xilinx Artix-7  https://www.mouser.com/new/xilinx/xilinx-artix-7-fpgas
 1. Raspberry Pi running https://downloads.raspberrypi.org/raspios_lite_armhf/ 
 1. Handy packages like openFPGALoader - complete list https://github.com/CarlFK/pici/blob/main/ansible/roles/onpi/tasks/apt.yml#L20
@@ -28,6 +30,7 @@ You will use your local machine for most of the work, then move the needed files
 
 The Pi OS boots from a Read Only file server. 
 Pi file system updates are stored in the pi's ram, which means whatever you do, (including break it) all gets reset when it is power cycled.
+</details>
 
 ### Build a bitstream
 Do this locally (your computer that you are likely using to read this wiki page.)  You might be able to do it all on the pi, you are welcome to try, but it's a bit lengthy and the pi probably doesn't have enough local storage. 
