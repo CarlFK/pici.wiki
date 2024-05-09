@@ -1,19 +1,11 @@
 # How to make the lights blink
-## Summary:
- 1. What it is. 
- 1. What is available. 
- 1. Build a bitstream
- 1. Put the bitstream on the pi
- 1. Load the bitstream onto the Arty
- 1. Watch the lights blink!
- 1. More examples, boot Linux!
-
-## Details:
+Or, a walk though of the system so you know first hand what is is and how you can use it.
 
 ### What it is
 Access to a real FPGA for you to experiment with.  
 The rest of this pages guides you though a few examples.
 You will use your local machine for most of the work, then move the needed files to the pi/arty to see what happens.  
+
 ### What is available
 <details>
 <summary>(You can skip this, but everyone wants to know what is "in the box")</summary>
@@ -33,21 +25,26 @@ Pi file system updates are stored in the pi's ram, which means whatever you do, 
 </details>
 
 ### Build a bitstream
-Do this locally (your computer that you are likely using to read this wiki page.)  You might be able to do it all on the pi, you are welcome to try, but it's a bit lengthy and the pi probably doesn't have enough local storage. 
+Do this locally (your computer that you are likely using to read this wiki page.)  (Don't try it on the pi, it will faile because there isn't enough ram or local storage.)
 
-   1. Follow these instructions to install the F4PGA tools and build the first example:
+   1. Install the F4PGA tools: 
 
 https://f4pga-examples.readthedocs.io/en/latest/getting.html
 
- When you get to this step:
+For `Select your target FPGA family:` select `Artix-7`
 
-`Select your target FPGA family:`
-select `Artix-7`
+   2. Run these 4 commands explained on https://f4pga-examples.readthedocs.io/en/latest/building-examples.html      
+```
+export F4PGA_INSTALL_DIR=~/opt/f4pga
+export FPGA_FAM="xc7"
+source "$F4PGA_INSTALL_DIR/$FPGA_FAM/conda/etc/profile.d/conda.sh"
+conda activate $FPGA_FAM
+```
+   3. Build the Counter test:
 
-   2. Build the counter test:
-      https://f4pga-examples.readthedocs.io/en/latest/xc7/counter_test.html
+ https://f4pga-examples.readthedocs.io/en/latest/xc7/counter_test.html
 
-For this step, you only need this one line
+The upload instructions expect you have a board plugged in locally, so only do the build step:
 
  `TARGET="arty_35" make -C counter_test`
 
@@ -57,13 +54,12 @@ Module `bitstream-generic` has finished its work!
 Target bitstream -> .../f4pga-examples/xc7/counter_test/build/arty_35/top.bit
 f4pga: DONE
 ```
-Then stop following the F4PGA tutorial and continue with the next step here:
 
 ### Put the bitstream on the pi
 
 Go to https://ps1.fpgas.mithis.com
 
-Pick a Pi, hit its Reset button.  Watch the boot messages in the status window.  When it says "piview ssh" that means the ssh server is ready for connections.  
+Pick a Pi, hit its Reset button to reboot the pi (which will power cycle the Arty board too.)  Watch the boot messages in the status window.  When it says "piview ssh" that means the ssh server is ready for connections.  
 
 Use scp to copy the file from your local box to the pi's Upload dir. 
 Find the port that is forwarded to the Pi's ssh, example: 10222 (the port is based on 100+N+"22")
@@ -73,7 +69,7 @@ Find the port that is forwarded to the Pi's ssh, example: 10222 (the port is bas
 
 ### Load the bitstream onto the Arty
 
-ssh into the pi.  Either click the ssh link in the browser to use the wssh client, or use your favorite ssh client.  I suggest adding your public key with `ssh-copy-id gh:CarlFK`)
+ssh into the pi.  Either click the ssh link in the browser to use the wssh client, or use your favorite ssh client.  (I suggest adding your public key with `ssh-copy-id gh:CarlFK`)
 
 do this:
 
