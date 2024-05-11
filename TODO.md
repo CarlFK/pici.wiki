@@ -1,5 +1,4 @@
- * DHCP config - map mac to IPs
-
- * firewall - map ports to local IPs (12322 to x.y.z.123:22)
-
- * camera - pi to nginx to video tag
+1. CI test.  
+*   Both as a legit test and also an example of how others can run tests from their own build system.
+*   https://github.com/CarlFK/pici/tree/main/ansible/roles/ci/files/t1
+*   build/deploy t1.v, run ty.py - error = something broke. 
