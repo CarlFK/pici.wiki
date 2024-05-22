@@ -1,23 +1,15 @@
-PiCI - Raspberry Pi setup for FPGA CI
-
-A Pi manages an FPGA board: load bitstream, check pmod and serial port, view the board with the Pi's camera.
-
 ## Using the system
-[[Getting-Started]] - less reading more doing.
+* [[Getting-Started]] - less reading more doing.
+* [[Access]] - to instances.  
+* [[Wiring-Diagram]] - What is connected to the FPGA board.
 
-[[Wiring-Diagram]] - What wires go where.
+## Why
+* [[Goals]] - Why this exists.  
 
 ## Building the system
-[[RoadMap]] - the grand plan
-
-[[BoM]] - stuff to buy
-
-[[ServerSetup]] - netboot server for Pi, CI, ssh tunnels, Pi status and power control.
-
-[[PiSetup]] - enable netboot, pmod hat, mount the camera and all the wires
-
-[[Install]] - hodgepodge of instructions to make the farm. 
-
-[[Access]] - to instances  
-
-[[TODO]] - Things to do.    
+* [[RoadMap]] - the grand plan
+* [[BoM]] - stuff to buy
+* [[ServerSetup]] - netboot server for Pi, CI, ssh tunnels, Pi status and power control.
+* [[PiSetup]] - enable netboot, pmod hat, mount the camera and all the wires
+* [[Install]] - Automated install once the hardware is in place.
+* [[TODO]] - More things to do.    
