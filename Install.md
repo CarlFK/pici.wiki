@@ -56,6 +56,11 @@ Log into pi as root to verify ssh keys are set and populate known_hosts.
 ```
 ssh root@10.21.0.134
 ```
+TODO: a bit more instruction here, like ... how does ansible get to pi?  (a: port number)
+```
+ansible-playbook ansible/site.yml --inventory-file ansible/inventory/hosts --user root --limit pi
+```
+
 ## Step 4
 Put the system into production mode (nfs is ro, enable overlayroot on pi)
 ```
