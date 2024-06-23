@@ -20,9 +20,14 @@ Once the base install is done: setup ssh keys, ip address, hostname.
 
 ssh in:
 ```
+sudo apt-get update --allow-releaseinfo-change; sudo apt upgrade
+
 sudo apt install ssh-import-id
 sudo ssh-import-id carlfk # give root your own public key
-sudo apt-get update --allow-releaseinfo-change; sudo apt upgrade
+
+sudo vim /etc/hostname /etc/hosts
+
+sudo vim /etc/network/interfaces
 ```
 Use your inventory parameters and the DC Video Team playbook to setup a pxe server:
 
