@@ -54,15 +54,15 @@ tio /dev/serial0
 journalctl -f -u dnsmasq.service
 ```
 ### Step 3.1
- 1. Put the system into maintance mode (pi can update the server)
- 1. update packages, install overlayroot (mount / on tmpfs over nfs) (this could be done with qemu on the server...)
+ 1. 'maintenance.sh' - Put the system into maintenance mode (pi can update the server)
  1. Log into pi as root to verify ssh keys are set and populate known_hosts.
 ```
 ssh root@10.21.0.134
 ```
+This repo has been checked out on the server.  it is handy to use that up update the pi (it takes over an hour.)
 TODO: a bit more instruction here, like ... how does ansible get to pi?  (a: port number)
 ```
-ansible-playbook ansible/site.yml --inventory-file ansible/inventory/hosts --user root --limit pi
+ansible-playbook ansible/site.yml -vv --inventory-file ansible/inventory/hosts --user root --limit pi
 ```
 
 ## Step 4
