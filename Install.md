@@ -54,10 +54,9 @@ tio /dev/serial0
 journalctl -f -u dnsmasq.service
 ```
 ### Step 3.1
-Put the system into maintance mode (pi can update the server)
-update packages, install overlayroot (mount / on tmpfs over nfs)
-(this could be done with qemu on the server...)
-Log into pi as root to verify ssh keys are set and populate known_hosts.
+ 1. Put the system into maintance mode (pi can update the server)
+ 1. update packages, install overlayroot (mount / on tmpfs over nfs) (this could be done with qemu on the server...)
+ 1. Log into pi as root to verify ssh keys are set and populate known_hosts.
 ```
 ssh root@10.21.0.134
 ```
