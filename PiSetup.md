@@ -1,4 +1,4 @@
-piv4
+Pi 4: 
 netboot is disabled by default, and you need to flash a config that enables it
 
 https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#BOOT_ORDER
@@ -25,6 +25,9 @@ if you instead name it pieeprom.upd, it will verify, rename recovery.bin and reb
 pieeprom.bin is better for a reusable card to bulk-flash many devices
 
 pieeprom.upd is more for an os to re-flash the firmware on the current pi
+
+details:
+https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#network-boot-flow
 
 https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-4-bootloader-configuration
 
