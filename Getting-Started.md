@@ -245,3 +245,4 @@ PING 192.168.100.100 (192.168.100.100): 56 data bytes
 64 bytes from 192.168.100.100: seq=1 ttl=64 time=4.538 ms
 ```
 
+What next?  maybe https://github.com/litex-hub/zephyr-on-litex-vexriscv
