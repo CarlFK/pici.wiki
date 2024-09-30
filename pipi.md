@@ -20,7 +20,9 @@
 
 CM1
 CM3
+CM3+
 CM4
+CM4s
 
 Zero
 Zero W
