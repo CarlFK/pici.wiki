@@ -1,11 +1,4 @@
 ```
-Zero
-Zero W
-Zero 2 W
-
-CM1
-CM3
-CM4
 
 1B
 1A
@@ -18,10 +11,20 @@ CM4
 3B
 3B+
 
+4A
 4B
 
 400
+
 5
 
-Pico
+CM1
+CM3
+CM4
+
+Zero
+Zero W
+Zero WH
+Zero v1.3
+Zero 2 W
 ```
