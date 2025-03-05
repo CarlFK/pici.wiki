@@ -57,11 +57,12 @@ f4pga: DONE
 
 ### Put the bitstream on the pi
 
-Go to https://ps1.fpgas.mithis.com
+Go to https://fpgas.online
 
 Pick a Pi, hit its Reset button to reboot the pi (which will power cycle the Arty board too.)  Watch the boot messages in the status window.  When it says "piview ssh" that means the ssh server is ready for connections.  
 
-Use scp to copy the file from your local box to the pi's Upload dir. 
+Use the Upload button in the upper right hand corner to
+or use scp to copy the file from your local box to the pi's Upload dir. 
 Find the port that is forwarded to the Pi's ssh, example: 10222 (the port is based on 100+N+"22")
 
 `scp -P 10222  counter_test/build/arty_35/top.bit pi@ps1.fpgas.mithis.com:Uploads`
