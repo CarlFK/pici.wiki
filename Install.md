@@ -1,11 +1,11 @@
 How to install the server (where everything gets installed to) on bare metal. 
 
 ## Summary:
- 1. build bare debian box ready for ansible
- 1. ansible part 1 - everything needed to netboot a pi, and the public facing server bits
- 1. put server into maintenance mode (pi has rw access to its files)
- 1. boot pi, more ansible
- 1. put server into production mode
+ 1. build bare Debian box ready for Ansible.
+ 1. Ansible part 1: Everything needed to netboot a pi, and the public facing server bits.
+ 1. Put server into maintenance mode (pi has RW access to the NFS files.)
+ 1. Boot a pi, do more Ansible.
+ 1. Put server into production mode.
 
 ## Step 0
 # Install the OS using the DebCof Video team box building process:
@@ -27,7 +27,6 @@ sudo ssh-import-id carlfk # give root your own public key
 
 sudo vim /etc/hostname /etc/hosts
 
-sudo vim /etc/network/interfaces
 ```
 Use your inventory parameters and the DC Video Team playbook to setup a pxe server:
 
@@ -54,21 +53,35 @@ tio /dev/serial0
 journalctl -f -u dnsmasq.service
 ```
 ### Step 3.1
- 1. 'maintenance.sh' - Put the system into maintenance mode (pi can update the server)
- 1. Log into pi as root to verify ssh keys are set and populate known_hosts.
+ 1. Put the system into maintenance mode so the pi can update the server.
+```
+maintenance.sh
+```
+ 1. Boot one pi:
+```
+poe.sh 3 1
+```
+1. Log into pi as root to verify ssh keys are set and populate known_hosts.
 ```
 ssh root@10.21.0.134
 ```
-This repo has been checked out on the server.  it is handy to use that up update the pi (it takes over an hour.)
-TODO: a bit more instruction here, like ... how does ansible get to pi?  (a: port number)
+This repo has been checked out on the server.  tmux and use it to update the pi. (It takes over an hour.)
 ```
+tmux
 ansible-playbook ansible/site.yml -vv --inventory-file ansible/inventory/hosts --user root --limit pi
 ```
-
+Shut down and drop power the pi:
+```
+ssh pi@10.21.0.134
+sudo poweroff
+poe.sh 3 2
+```
 ## Step 4
-Put the system into production mode (nfs is ro, enable overlayroot on pi)
+Put the system into production mode (nfs is ro, enable overlayroot on pi) and turn on every pi:
 ```
 production.sh
+allpoe.sh 1
+
 ```
 The system is ready for public consumption. 
 
