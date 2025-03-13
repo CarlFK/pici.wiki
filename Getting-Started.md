@@ -3,8 +3,10 @@ Or, a walk though of the system so you know first hand what is is and how you ca
 
 ### What it is
 Access to a real FPGA for you to experiment with.  
-The rest of this pages guides you though a few examples.
-You will use your local machine for most of the work, then move the needed files to the pi/arty to see what happens.  
+This page guides you though a few examples.
+
+**NOTE**: You will bounce back and forth between this page and the well written f4pga-examples pages which assume you have an FPGA dev board connected locally. 
+You will use your local machine for most of the work, then move the needed files to the pi to load onto the Arty. 
 
 ### What is available
 <details>
