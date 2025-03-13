@@ -63,18 +63,13 @@ Go to https://fpgas.online
 
 Pick a Pi, hit its Reset button to reboot the pi (which will power cycle the Arty board too.)  Watch the boot messages in the status window.  When it says "piview ssh" that means the ssh server is ready for connections.  
 
-Use the Upload button in the upper right hand corner to
-or use scp to copy the file from your local box to the pi's Upload dir. 
-Find the port that is forwarded to the Pi's ssh, example: 10222 (the port is based on 100+N+"22")
-
-`scp -P 10222  counter_test/build/arty_35/top.bit pi@ps1.fpgas.mithis.com:Uploads`
-(the password will be displayed in the login banner.)
-
+Use the Upload button in the upper right hand corner to upload `counter_test/build/arty_35/top.bit`  (scp works too.)
+  
 ### Load the bitstream onto the Arty
 
-ssh into the pi.  Either click the ssh link in the browser to use the wssh client, or use your favorite ssh client.  (I suggest adding your public key with `ssh-copy-id gh:CarlFK`)
+ssh to the pi.  Either the wssh client, or use your favorite ssh client.  (I suggest adding your public key with `ssh-copy-id gh:CarlFK`)
 
-do this:
+Load top.bit into the Arty's flash:
 
 `openFPGALoader -b arty Uploads/top.bit`
 
@@ -88,15 +83,15 @@ Flash SRAM: [==================================================] 100.00%
 Done
 ```
 ### Watch the lights blink:
-Click the 'play' button on the video player.  You should see the LEDs on the Arty board flashing.  
+You should see the LEDs on the Arty board flashing.  
 
-Sadly there is a good 30-60 seconds of latency between the camera and the video player.  When openFPGALoader is done, look at the prompt hour:min:sec , and wait for that time stamp to show up on the video feed. VLC is slightly better, but only by about 5 seconds, so not really.  Someday this will be better: https://github.com/CarlFK/pici/issues/15
+Sadly there is a good 30-60 seconds of latency between the camera and the video player.  When openFPGALoader is done, look at the prompt hour:min:sec , and wait for that time stamp to show up on the video feed.  Someday this will be better: https://github.com/CarlFK/pici/issues/15
 
 The camera's field of view isn't always the best, so you may only see some flicker off to the side.  
 
 ### More examples, boot Linux!
 
-The f4pga-examples docs have more examples.  It doesn't make much sense to try the ones that require touching the switches on the board.  Some need a tftp server and networking, the pi has this setup already do all you have to do is follow the instructions below to put the files into /srv/tftp.
+The f4pga-examples docs have more examples.  It doesn't make much sense to try the ones that require touching the switches on the board.  Some need a tftp server and networking, the pi has this setup already, all you have to do is follow the instructions below to put the files into the pi's /srv/tftp.
 
 * picosoc_demo
 * LiteX  
@@ -130,7 +125,7 @@ ssh to the pi, use tmux (or screen, or many ssh connections) to have 2 shells to
 
 `tio /dev/ttyUSB1' 
 
-tio is a handy Terminal IO client.  like it tells you: ^Tq to quit. (don't quit just yet.)
+tio is a handy Terminal IO client.  you will want to know ^Tq to quit. (don't quit just yet.)
 
 On a freshly rebooted system (pi/arty) you will see the default Arty menu (the BTNs are the buttons on the board, not the keys on your keyboard, so don't try typing BTN.) or a spew of I'm not sure what the previous demo was doing to the serial port.  You should see the Litex boot messages once you load it in the 2nd shell:
 
@@ -152,7 +147,7 @@ Settings Leds to 0x101010
 
 ### Linux LiteX 
 
-The F4PGA docs get are a bit wonky (I think?) so I logged https://github.com/chipsalliance/f4pga-examples/issues/381 and a patch.  Until that issue gets resolved and I remove this, you will need to:
+The F4PGA docs get are a bit wonky, I logged https://github.com/chipsalliance/f4pga-examples/issues/381 and a patch.  Until that issue gets resolved and I remove this, you will need to:
 
 `git submodule update --init --recursive`
 
