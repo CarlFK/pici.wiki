@@ -1,6 +1,5 @@
 ## Using the system
 * [[Getting-Started]] - less reading more doing.
-* [[Access]] - to instances.  
 * [[Wiring-Diagram]] - What is connected to the FPGA board.
 
 ## Why
