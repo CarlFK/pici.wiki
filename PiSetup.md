@@ -1,3 +1,18 @@
+Summary: No SD card, enable net boot, plug in cables.
+
+Cabling: [[Card-Assembly-Procedure]] and [[Wiring-Diagram]]
+
+Enabling Net Boot:
+
+Current 3B+ and 3A+ default to Net Boot.  (I assume 4 and above do too.)
+
+Legacy instructions: 
+
+/boot/config.txt
+```
+program_usb_boot_mode=1
+```
+
 Pi 4: 
 netboot is disabled by default, and you need to flash a config that enables it
 
