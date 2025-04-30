@@ -47,20 +47,13 @@ ansible-playbook ansible/site.yml --inventory-file ansible/inventory/hosts --use
 Now you should have a dhcp/dns/tftp server on the local nic.
 
 ## Step 3
-Boot netboot a Pi, you should see activity on server:
-```
-tio /dev/serial0
-journalctl -f -u dnsmasq.service
-```
-### Step 3.1
+
  1. Put the system into maintenance mode so the pi can update the server.
 ```
 maintenance.sh
 ```
- 1. Boot one pi:
-```
-poe.sh 3 1
-```
+End of maintenance.sh boots the maintenance Pi.  
+
 1. Log into pi as root to verify ssh keys are set and populate known_hosts.
 ```
 ssh root@10.21.0.134
