@@ -50,7 +50,7 @@ Now you should have a dhcp/dns/tftp server on the local nic.
 
  1. Put the system into maintenance mode so the pi can update the server.
 ```
-maintenance.sh
+sudo maintenance.sh
 ```
 End of maintenance.sh boots the maintenance Pi.  
 
@@ -66,9 +66,7 @@ ansible-playbook ansible/site.yml -vv --inventory-file ansible/inventory/hosts -
 ## Step 4
 Put the system into production mode (nfs is ro, enable overlayroot on pi) and turn on every pi:
 ```
-production.sh
-allpoe.sh 1
-
+sudo production.sh
 ```
 The system is ready for public consumption. 
 
