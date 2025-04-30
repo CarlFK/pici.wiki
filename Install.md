@@ -56,18 +56,12 @@ End of maintenance.sh boots the maintenance Pi.
 
 1. Log into pi as root to verify ssh keys are set and populate known_hosts.
 ```
-ssh root@10.21.0.134
+ssh root@${mpi_ip}
 ```
 This repo has been checked out on the server.  tmux and use it to update the pi. (It takes over an hour.)
 ```
 tmux
 ansible-playbook ansible/site.yml -vv --inventory-file ansible/inventory/hosts --user root --limit pi
-```
-Shut down and drop power the pi:
-```
-ssh pi@10.21.0.134
-sudo poweroff
-poe.sh 3 2
 ```
 ## Step 4
 Put the system into production mode (nfs is ro, enable overlayroot on pi) and turn on every pi:
