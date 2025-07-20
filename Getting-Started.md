@@ -59,11 +59,13 @@ f4pga: DONE
 
 ### Put the bitstream on the pi
 
-Go to https://fpgas.online
+Go to https://ps1.fpgas.online
 
-Pick a Pi, hit its Reset button to reboot the pi (which will power cycle the Arty board too.)  Watch the boot messages in the status window.  When it says "piview ssh" that means the ssh server is ready for connections.  
+Pick a Pi, click its "[Use this FPGA](https://ps1.fpgas.online/fpgas/pi3.html)", hit its Reset 
+<img width="357" height="49" alt="image" src="https://github.com/user-attachments/assets/ef773ba5-7872-4a71-8700-ebc1dc804de0" />
+ button to reboot the pi (which will power cycle the Arty board too.)  Watch the boot messages in the status window.  When it says "piview ssh" that means the ssh server on the Pi is ready for connections.  
 
-Use the Upload button in the upper right hand corner to upload `counter_test/build/arty_35/top.bit`  (scp works too.)
+Use the Upload button in the upper right hand corner to upload `counter_test/build/arty_35/top.bit`  (the scp command under `Accessing directly` works too.)
   
 ### Load the bitstream onto the Arty
 
