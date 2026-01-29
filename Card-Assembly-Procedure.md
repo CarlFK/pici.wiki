@@ -1,6 +1,6 @@
 * camera ribbon cable through hat, cable to pi, hat on pi
 * 4 screws into card, secure with 4 donuts
-* pi on screws, screw into hat standoffs
+* pi on screws, attach hat standoffs to screws sticking up through pi
 
 * velcro straps into slots 
 * Arty LRF into holes, hot glue from behind
