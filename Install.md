@@ -34,15 +34,17 @@ Clone this repo and the dc-video team ansible next to each other:
 ```
 git clone https://github.com/CarlFK/pici
 git clone https://salsa.debian.org/debconf-video-team/ansible dc_a
+
+(in the following examples, replace negk with your hostname)
 ```
- - put your machine's hostname in ansible/inventory/hosts under [pxe] (wut? and [users])
- - put your machine's 2 MACs into ansible/inventory/host_vars/negk.yml (replace negk with your hostname)
+ - put your machine's hostname in ansible/inventory/hosts under [pxe] and [xyz] 
+ - put your machine's 2 MACs into ansible/inventory/host_vars/negk.yml 
  - your admin user in ansible/inventory/group_vars/all/all.yml
  - maybe put your box's IP to ansible/inventory/hosts
 
 ```
-ansible-playbook dc_a/site.yml --inventory-file pici/ansible/inventory/hosts --user root
-ansible-playbook ansible/site.yml --inventory-file ansible/inventory/hosts --user root --limit negk
+ansible-playbook dc_a/site.yml --inventory-file pici/ansible/inventory/hosts --user root --limit negk
+ansible-playbook pici/ansible/site.yml --inventory-file pici/ansible/inventory/hosts --user root --limit negk
 ```
 Now you should have a dhcp/dns/tftp server on the local nic.
 
