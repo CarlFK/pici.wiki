@@ -7,15 +7,15 @@ How to install the server (where everything gets installed to) on bare metal.
  1. Boot a pi, do more Ansible.
  1. Put server into production mode.
 
-## Step 0
+## Step 1
 # Install the OS using the DebCof Video team box building process:
 
 https://github.com/CarlFK/veyepar/wiki/System-Stack#what-to-do-first
 
-When the setup process asks for `hostname: voctotest (default)` replace with `base`.
-(we don't want a video mixer, we want a simple Debian box.)
+When the setup process asks for `hostname: voctotest (default)` replace voctotest with `base`.
+(we don't want a video mixer, we want a simple base Debian box.)
 
-## Step 1
+## Step 2
 Once the base install is done: setup ssh keys, ip address, hostname.
 
 ssh in:
