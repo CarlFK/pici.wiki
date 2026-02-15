@@ -1,7 +1,7 @@
 How to install the server (where everything gets installed to) on bare metal. 
 
 ## Summary:
- 1. build bare Debian box ready for Ansible.
+ 1. build base Debian box ready for Ansible.
  1. Ansible part 1: Everything needed to netboot a pi, and the public facing server bits.
  1. Put server into maintenance mode (pi has RW access to the NFS files.)
  1. Boot a pi, do more Ansible.
