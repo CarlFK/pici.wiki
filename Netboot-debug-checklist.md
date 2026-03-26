@@ -36,12 +36,14 @@ val2:~$ sudo mount -t nfs -o nfsvers=3,rw 10.21.0.1:/srv/nfs/rpi/trixie/boot /tm
 val2:~$ touch /tmp/nfs/boot/ssh
 touch: cannot touch '/tmp/nfs/boot/ssh': Permission denied
 
+val2:~$ sudo touch /tmp/nfs/boot/ssh
+val2:~$ ls -la /tmp/nfs/boot/ssh 
+-rw-r--r-- 1 root root 0 Mar 26 09:26 /tmp/nfs/boot/ssh
 
-val2:~$ findmnt /tmp/nfs/boot
-TARGET SOURCE   FSTYPE OPTIONS
-/tmp/nfs/boot
-       10.21.0.1:/srv/nfs/rpi/trixie/boot
-                nfs    rw,relatime,vers=3,rsize=524288,wsize=524288,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=s
+
+val2:~$ findmnt /tmp/nfs/boot 
+TARGET        SOURCE                             FSTYPE OPTIONS
+/tmp/nfs/boot 10.21.0.1:/srv/nfs/rpi/trixie/boot nfs    rw,nosuid,nodev,noexec,relatime,vers=3,rsize=524288,wsize=524288,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.21.0.1,mountvers=3,mountport=36735,mountproto=udp,local_lock=none,addr=10.21.0.1
 
 val2:~$ ls -lad /srv/nfs/rpi/trixie/boot
 drwxr-xr-x 3 root root 4096 Mar 26 08:30 /srv/nfs/rpi/trixie/boot
