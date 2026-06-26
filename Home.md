@@ -1,5 +1,6 @@
 ## Using the system
 * [[Getting-Started]] - less reading more doing.
+* [[A-few-more-canned-examples]] - Some fun proven projects that should just work.
 * [[Wiring-Diagram]] - What is connected to the FPGA board.
 
 ## Why
