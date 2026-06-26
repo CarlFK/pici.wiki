@@ -4,7 +4,7 @@
 * [[Wiring-Diagram]] - What is connected to the FPGA board.
 
 ## Why
-* [[Goals]] - Why this exists.  
+* [[Goals]] - Why this exists.  [[Justification]]
 
 ## Building the system
 * [[RoadMap]] - the grand plan
