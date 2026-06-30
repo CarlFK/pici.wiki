@@ -1,4 +1,4 @@
-Why should anyone explore this FPGA.online project?
+Why should anyone explore this FPGAs.online project?
 
 1. FPGA knowledge is valuable
 1. FPGA studying requires an FPGA
@@ -10,7 +10,7 @@ Why should anyone explore this FPGA.online project?
 "If you enjoy FPGA design and really invest your time into getting good at it, then the world is your oyster. There are no lack of jobs for good FPGA people."  https://www.reddit.com/r/FPGA/comments/1ncxh3d/comment/ndcxu3q/
 
 # FPGA studying requires an FPGA
-You can learn by reading and using simulators, but that only goes so far.    It is fair enough to say  FPGA studying requires having an FPGA development board.  This site provides real boards for you.  The same boards used in many collage labs.  
+You can learn by reading and using simulators, but that only goes so far.    It is fair enough to say  FPGA studying requires having an FPGA development board.  This site provides real boards for you.  The same boards used in many collage labs.   Arty A7-35T w/ Xilinx Artix-7 https://www.mouser.com/new/digilent/digilent-arty-a7-100t-board/
 
 # Beginner friendly steps 
 This site provides beginner friendly steps to use the provided boards.  
