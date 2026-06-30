@@ -18,6 +18,6 @@ Really this site shows you extra steps needed to use other FPGA training sites w
 In a nut-shell: when it is time to upload your file to the FPGA board, you need to use the site's Upload button, use the site's shell to run openFPGALoader.  
 
 # The examples and tooling use FOSS software
-Free and Open Source software has proven sustainable.  This site and the provided examples do not rely or require any closed source proprietary software.   You are free to use it on your own and test the results on the provided hardware.
+Free and Open Source software has proven sustainable.  This site and the provided examples do not rely or require any closed source proprietary software.   You are free to use whatever software you want on your own and test the results on the provided hardware.
 
 
