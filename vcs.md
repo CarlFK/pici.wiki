@@ -1,9 +1,10 @@
 https://vcfmw.org
 
 # wafer.space
-* poster 
-* * Retro Chips
-* * * Z80
+* poster: QR (every URL gets a QR), Prices, dates, github URLs, docker url 
+* laptop to browse the site? 
+* * list of Retro Chips
+* * * Z80 (github?)
 
 * wafers
 * * raw (bling that people can touch and get excited about.)
@@ -26,10 +27,12 @@ https://vcfmw.org
 * kit: Arty/Pi/board
 
 # tinytapeout.com
-* poster 
+* poster - "talk to me about making a workshop happen" (better words?)
 * https://tinytapeout.com/workshops/ 
 * wokwi
 * * https://wokwi.com/projects/354858054593504257
+* * laptop with the designer for people to play with
+* * * monitor so onlookers see people playing with wokwi
 
 # power 
 * 2 x extension cord 
