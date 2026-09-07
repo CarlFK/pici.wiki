@@ -24,7 +24,7 @@ https://vcfmw.org
 # fpgas.online
 * poster
 * laptop 
-* kit: Arty/Pi/board
+* kit: Arty/Pi card
 
 # tinytapeout.com
 * poster - "talk to me about making a workshop happen" (better words?)
