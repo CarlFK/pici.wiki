@@ -34,6 +34,9 @@ https://vcfmw.org
 * * laptop with the designer for people to play with
 * * * monitor so onlookers see people playing with wokwi
 
+# other
+* 3d printed gate
+
 # power 
 * 2 x extension cord 
 * 3 x long power strips 
