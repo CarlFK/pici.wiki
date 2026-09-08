@@ -36,6 +36,7 @@ https://vcfmw.org
 
 # other
 * 3d printed gate
+* hdmi switcher
 
 # power 
 * 2 x extension cord 
