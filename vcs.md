@@ -38,5 +38,9 @@ https://vcfmw.org
 * 2 x extension cord 
 * 3 x long power strips 
 
+# tape 
+* blue for posters 
+* gaff for whatever 
+* clamps to hold power strips to table
 
 
