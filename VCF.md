@@ -4,7 +4,9 @@ https://vcfmw.org
 * poster: QR (every URL gets a QR), Prices, dates, github URLs, docker url 
 * laptop to browse the site? 
 * * list of Retro Chips
-* * * Z80 (github?)
+* * * Zilog's Z80 https://github.com/rejunity/ws0-z80-open-silicon-gf180mcu 
+* * * 6602 https://github.com/AvalonSemiconductors/ws-submission-2025 
+* * * 
 
 * wafers
 * * raw (bling that people can touch and get excited about.)
