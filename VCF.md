@@ -36,6 +36,13 @@ https://vcfmw.org
 * * laptop with the designer for people to play with
 * * * monitor so onlookers see people playing with wokwi
 
+# moniters:
+* microscope - 42"
+* wokwi - medium
+* KianV ulnux - small
+* fpgas.online - small
+
+
 # other
 * 3d printed gate
 * hdmi switcher
