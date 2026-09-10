@@ -52,4 +52,6 @@ https://vcfmw.org
 * gaff for whatever 
 * clamps to hold power strips to table
 
+# other
+* tube for poster transport 
 
