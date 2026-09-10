@@ -28,6 +28,7 @@ https://vcfmw.org
 * laptop 
 * kit: Arty/Pi card
 
+
 # tinytapeout.com
 * poster - "talk to me about making a workshop happen" (better words?)
 * https://tinytapeout.com/workshops/ 
@@ -35,6 +36,9 @@ https://vcfmw.org
 * * https://wokwi.com/projects/354858054593504257
 * * laptop with the designer for people to play with
 * * * monitor so onlookers see people playing with wokwi
+* inverter model
+* ps1 cards
+
 
 # moniters:
 * microscope - 42"
