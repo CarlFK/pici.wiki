@@ -30,7 +30,7 @@ https://vcfmw.org
 * * https://wokwi.com/projects/354858054593504257
 * * laptop with the designer for people to play with
 * * * monitor so onlookers see people playing with wokwi
-* 
+* tinytapeout.fpgas.online 910 box
 * inverter model  3d printed gate
 
 
