@@ -37,7 +37,7 @@ git clone https://salsa.debian.org/debconf-video-team/ansible dc_a
 
 (in the following examples, replace negk with your hostname)
 ```
- - put your machine's hostname in ansible/inventory/hosts under [pxe] and [xyz] 
+ - put your machine's hostname in ansible/inventory/hosts under [pxe] [nbp] [pig] (debian pxe, net boot pi, pi gateway (I think))
  - put your machine's 2 MACs into ansible/inventory/host_vars/negk.yml 
  - your admin user in ansible/inventory/group_vars/all/all.yml
  - maybe put your box's IP to ansible/inventory/hosts
