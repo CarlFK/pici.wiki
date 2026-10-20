@@ -43,8 +43,8 @@ git clone https://salsa.debian.org/debconf-video-team/ansible dc_a
  - maybe put your box's IP to ansible/inventory/hosts
 
 ```
-ansible-playbook dc_a/site.yml --inventory-file pici/ansible/inventory/hosts --user root --limit negk
-ansible-playbook pici/ansible/site.yml --inventory-file pici/ansible/inventory/hosts --user root --limit negk
+ansible-playbook dc_a/site.yml --inventory pici/ansible/inventory/hosts --user root --limit negk
+ansible-playbook pici/ansible/site.yml --inventory pici/ansible/inventory/hosts --user root --limit negk
 ```
 Now you should have a dhcp/dns/tftp server on the local nic.
 
@@ -63,7 +63,7 @@ ssh root@${mpi_ip}
 This repo has been checked out on the server.  tmux and use it to update the pi. (It takes over an hour.)
 ```
 tmux
-ansible-playbook ansible/site.yml -vv --inventory-file ansible/inventory/hosts --user root --limit pi
+ansible-playbook ansible/site.yml -vv --inventory ansible/inventory/hosts --user root --limit pi
 ```
 ## Step 4
 Put the system into production mode (nfs is ro, enable overlayroot on pi) and turn on every pi:
